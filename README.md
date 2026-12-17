@@ -51,5 +51,4 @@ Project Purpose
 This project helps manage student information and analyze academic performance using Python programming.
 
 Author
-
-Dilleswari Korada
+Jammala Gayathri
